@@ -1,327 +1,336 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shree Shyam Fast Food Corner</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d0f33">
+<title>For Ashmita ♡</title>
+<meta name="claude:search" content="A romantic New Year greeting page made for a phone. It has a moonlit scene, a live countdown to 2027, a days-together counter, playable soft instrumental tunes, a list of love songs, promises, a letter and surprise messages with fireworks. Night plum and rose colours with script lettering. Also: love letter website, New Year card, couple page.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
-body{background:#111;color:white;}
-
-header{
-background:linear-gradient(135deg,#000,#222);
-padding:20px;
-text-align:center;
-border-bottom:3px solid gold;
-}
-header h1{color:gold;}
-
-nav{
-display:flex;
-justify-content:center;
-gap:20px;
-background:#000;
-padding:10px;
-position:sticky;
-top:0;
-}
-nav a{color:white;text-decoration:none;}
-nav a:hover{color:gold;}
-
-.section{padding:40px 20px;max-width:1100px;margin:auto;}
-.section h2{text-align:center;margin-bottom:20px;color:gold;}
-
-.menu-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.card{
-background:#1b1b1b;
-padding:20px;
-border-radius:12px;
-box-shadow:0 0 10px rgba(255,215,0,0.2);
-transition:.3s;
-}
-.card:hover{
-transform:translateY(-5px);
-box-shadow:0 0 20px rgba(255,215,0,0.5);
-}
-.card h3{color:gold;margin-bottom:10px;}
-
-select{
-width:100%;
-padding:6px;
-margin-bottom:10px;
-border-radius:6px;
-}
-
-button{
-width:100%;
-padding:8px;
-background:gold;
-border:none;
-cursor:pointer;
-font-weight:bold;
-border-radius:6px;
-}
-
-.cart-box{
-position:fixed;
-right:20px;
-bottom:20px;
-background:#000;
-padding:15px;
-width:270px;
-border-radius:10px;
-box-shadow:0 0 20px rgba(255,215,0,0.4);
-max-height:400px;
-overflow-y:auto;
-}
-
-footer{
-background:#000;
-text-align:center;
-padding:20px;
-margin-top:40px;
-border-top:2px solid gold;
-}
-
-.whatsapp-float{
-position:fixed;
-width:60px;
-height:60px;
-bottom:20px;
-left:20px;
-background:#25d366;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-box-shadow:0 0 15px rgba(0,0,0,0.4);
-}
-.whatsapp-float img{width:35px;}
-
-@media(max-width:600px){
-.menu-grid{grid-template-columns:1fr;}
-}
+/* Phone-only layout: one 430px column. Night plum ground, rose support, moon-cream accent. */
+:root{--night:#1d0f33;--plum:#32184a;--rose:#ff8fb6;--hot:#e23d78;--cream:#ffeedd;--ink:#4a2239;--soft:#f1d6e5;--script:"Great Vibes",cursive;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;background:#12091f}
+body{margin:0 auto;max-width:430px;color-scheme:dark;background:var(--night);color:#fff6fa;font:16px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip;position:relative;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p,ul{margin:0}
+h2{font:400 46px/1.1 var(--script);color:var(--rose);text-align:center;text-wrap:balance}
+h2+p{text-align:center;color:var(--soft);margin:8px auto 26px;max-width:300px}
+section{padding:56px 20px;scroll-margin-top:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:27px;background:linear-gradient(#f2538b,#d53471);color:#fff;font-weight:600;box-shadow:0 10px 26px #e23d7859}
+.btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-
 <body>
 
-<header>
-<h1>SHREE SHYAM FAST FOOD CORNER</h1>
-<p>Shop No. 3, Near Balmiki Mandir, Mangal Bajar Road</p>
-</header>
+<style>
+#home{padding:0;position:relative;background:linear-gradient(#1d0f33,#4b1f5c 34%,#a03f78 56%,#1d0f33 74%)}
+.top{padding:calc(30px + env(safe-area-inset-top,0px)) 20px 0;text-align:center;position:relative;z-index:1}
+.top b{display:block;font:400 64px/1.1 var(--script);color:#ffa9c7}
+.top h1{font:500 32px/1.2 var(--serif);max-width:320px;margin:8px auto 0;text-wrap:balance}
+#scene{display:block;width:100%;height:auto;margin-top:-34px}
+.star{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}}
+.lamp{animation:up 7s ease-in-out infinite alternate}
+@keyframes up{to{transform:translateY(-16px)}}
+.beat{transform-box:fill-box;transform-origin:center;animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.18)}}
+.intro{padding:4px 20px 48px;margin-top:-1px;position:relative;background:var(--night)}
+.intro p{color:var(--soft);margin-bottom:24px}
+#count{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;margin:0 0 26px}
+#count b{display:block;font:500 38px/1.1 var(--serif);color:var(--cream);font-variant-numeric:tabular-nums}
+#count span{font-size:14px;color:var(--soft)}
+#cap{text-align:center;color:var(--cream)!important;margin-bottom:10px!important}
+</style>
+<section id="home">
+ <div class="top"><b>My Ashmita ♡</b><h1>My New Year wish is always you.</h1></div>
+ <svg id="scene" viewBox="0 0 430 400" role="img" aria-label="A couple sitting close together on a hill under a full moon, with lanterns floating up">
+  <defs>
+   <radialGradient id="glow"><stop offset=".4" stop-color="#ffd9c4" stop-opacity=".55"/><stop offset="1" stop-color="#ff9dbd" stop-opacity="0"/></radialGradient>
+   <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6e6"/><stop offset="1" stop-color="#ffcfb4"/></linearGradient>
+   <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#34164a"/><stop offset="1" stop-color="#1d0f33"/></linearGradient>
+   <linearGradient id="lp" x2="0" y2="1"><stop stop-color="#ff9a76"/><stop offset="1" stop-color="#ffe2a3"/></linearGradient>
+   <path id="h" d="M0 5C-6-6-20-2-15 9-12 16-4 20 0 25 4 20 12 16 15 9 20-2 6-6 0 5Z"/>
+   <g id="l"><circle r="26" cy="2" fill="#ffc58a" opacity=".16"/><path d="M-10-14Q0-20 10-14L12 8Q0 14-12 8Z" fill="url(#lp)"/><path d="M4-17 10-14 12 8 5 11Z" fill="#e8694f" opacity=".4"/><ellipse cy="9" rx="8" ry="2.5" fill="#fff3cf"/></g>
+  </defs>
+  <g id="stars"></g>
+  <circle cx="215" cy="205" r="190" fill="url(#glow)"/>
+  <circle cx="215" cy="205" r="112" fill="url(#moon)"/>
+  <g fill="#f3b69f" opacity=".35"><circle cx="160" cy="160" r="15"/><circle cx="268" cy="150" r="10"/><circle cx="286" cy="196" r="18"/><circle cx="196" cy="128" r="7"/></g>
+  <path d="M0 292Q70 240 140 276T290 262T430 272V400H0Z" fill="#7a3270" opacity=".75"/>
+  <path d="M0 322Q60 284 130 304T300 300T430 304V400H0Z" fill="#552560"/>
+  <path d="M0 352Q110 306 215 308T430 346V400H0Z" fill="url(#hill)"/>
+  <use class="beat" href="#h" x="214" y="128" fill="#e23d78"/>
+  <!-- him -->
+  <g fill="#1c1030">
+   <path d="M216 318C214 276 220 246 246 241 276 242 292 268 293 318Z"/>
+   <path d="M238 226H255V248H238Z"/><ellipse cx="246" cy="212" rx="20" ry="23"/>
+   <path d="M224 211C220 190 235 181 249 184 265 183 273 198 268 215 262 200 236 198 224 211Z"/>
+  </g>
+  <path d="M268 246C284 256 292 280 293 318L286 318C285 286 280 262 268 246Z" fill="#c9628c" opacity=".7"/>
+  <!-- her -->
+  <path d="M138 318C139 282 150 260 176 257 206 257 220 280 222 318Z" fill="#8e2f62"/>
+  <path d="M138 318C139 282 150 260 170 257 154 270 147 290 146 318Z" fill="#ff9dbd" opacity=".75"/>
+  <path d="M168 214C186 200 210 208 213 230 215 250 206 262 208 290 194 300 170 299 159 291 166 268 152 238 168 214Z" fill="#2b1330"/>
+  <path d="M168 214C160 226 160 240 165 254 169 270 164 282 159 291 166 294 171 294 172 294 180 268 164 244 172 212Z" fill="#a34a6e" opacity=".6"/>
+  <g fill="#ffeedd"><circle cx="177" cy="217" r="4"/><circle cx="184" cy="212" r="4.5"/><circle cx="192" cy="210" r="4"/></g><circle cx="184" cy="212" r="1.8" fill="#e23d78"/>
+  <!-- his arm around her -->
+  <path d="M250 256C226 262 196 266 160 278 154 281 156 290 163 289 196 284 232 284 252 276Z" fill="#1c1030"/><ellipse cx="160" cy="284" rx="8" ry="5.5" fill="#c98270"/>
+  <path d="M106 318Q215 298 326 318 340 332 312 334 215 322 118 334 92 332 106 318Z" fill="#d5557f"/><path d="M118 326Q215 310 314 326" fill="none" stroke="#ffc2d6" stroke-width="2" stroke-dasharray="7 6"/>
+  <g fill="none" stroke="#7a3270" stroke-width="2"><path d="M46 356q0-22 6-34M60 358q2-18 12-28M372 356q0-24-6-36M388 360q2-20 12-28"/></g>
+  <g fill="#ff8fb6"><circle cx="52" cy="320" r="5"/><circle cx="73" cy="328" r="4"/><circle cx="366" cy="318" r="5"/><circle cx="401" cy="330" r="4"/></g>
+  <use class="lamp" href="#l" x="52" y="170"/><use class="lamp" href="#l" x="378" y="130" style="animation-delay:-3s"/><use class="lamp" href="#l" x="92" y="92" style="animation-delay:-5s"/><use class="lamp" href="#l" x="350" y="222" style="animation-delay:-1.5s"/>
+ </svg>
+ <div class="intro">
+  <p id="cap" aria-live="polite">Our 2027 begins in</p>
+  <div id="count"><div><b id="cd">0</b><span>days</span></div><div><b id="ch">0</b><span>hours</span></div><div><b id="cm">0</b><span>minutes</span></div><div><b id="cs">0</b><span>seconds</span></div></div>
+  <button class="btn" id="open1">Open your New Year surprise ♡</button>
+  <p style="margin:28px 0 0">Hey Bbu, my Sona… as one more year begins, I just want you to know how special you are to me. Thank you for every laugh, every late-night conversation, every little fight we turned into a reason to understand each other better, and every beautiful moment in between.</p>
+ </div>
+</section>
 
-<nav>
-<a href="#burgers">Burgers</a>
-<a href="#momos">Momos</a>
-<a href="#chaap">Chaap</a>
-<a href="#chinese">Chinese</a>
-<a href="#combo">Combo</a>
+<style>
+#story{background:#d9447c;text-align:center;color:#fff}
+#story strong{display:block;font:500 34px/1.2 var(--serif);margin:6px 0 20px}
+#days{display:block;font:500 112px/1 var(--serif);color:var(--cream);font-variant-numeric:tabular-nums}
+#story p{margin-top:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;margin-top:26px;border-top:1px solid #ffffff66;padding-top:18px}
+.row b{display:block;font:500 34px/1.1 var(--serif)}
+</style>
+<section id="story">
+ <div>The day our story began</div><strong>27 September 2025</strong>
+ <b id="days">—</b><div>days together</div>
+ <div class="row"><div><b>∞</b>Conversations</div><div><b>♡</b>Reasons to smile</div></div>
+ <p>And my favourite chapter is still being written…</p>
+</section>
+
+<style>
+#wishes{background:var(--plum)}
+.wish{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;padding:20px 0}
+.wish+.wish{border-top:1px solid #ffffff26}
+.wish svg{width:76px;height:76px}
+h3{font:500 22px/1.25 var(--serif);color:var(--cream);margin-bottom:4px}
+.wish p{color:var(--soft)}
+</style>
+<section id="wishes"><h2>More of these, in every year</h2><p>More smiles, more memories, more little moments with you.</p>
+ <div class="wish"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#a03f78"/><g id="gl"><path d="M20 20 37 16 38 34Q36 44 29 45 21 43 20 34Z" fill="#fff3e2" transform="rotate(12 30 30)"/><path d="M21 30 38 27 38 34Q36 44 29 45 21 43 20 34Z" fill="#ffc46b" transform="rotate(12 30 30)"/><path d="M27 45 23 61M17 60l12 3" stroke="#fff3e2" stroke-width="3" stroke-linecap="round"/></g><use href="#gl" transform="matrix(-1 0 0 1 77 0)"/></svg><div><h3>My first toast</h3><p>To you, cutie. May your days be full of happiness, courage, and beautiful surprises.</p></div></div>
+ <div class="wish"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#4b1f5c"/><g fill="#ff9dbd"><ellipse id="pt" cx="38" cy="23" rx="9" ry="13"/><use href="#pt" transform="rotate(72 38 38)"/><use href="#pt" transform="rotate(144 38 38)"/><use href="#pt" transform="rotate(216 38 38)"/><use href="#pt" transform="rotate(288 38 38)"/></g><circle cx="38" cy="38" r="7" fill="#ffd98e"/></svg><div><h3>Dreamy days ahead</h3><p>May we keep making memories that feel like our favourite songs.</p></div></div>
+ <div class="wish"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#1d0f33"/><g stroke-width="3.5" stroke-linecap="round"><g stroke="#ffd98e"><path id="ry" d="M38 28V14"/><use href="#ry" transform="rotate(90 38 38)"/><use href="#ry" transform="rotate(180 38 38)"/><use href="#ry" transform="rotate(270 38 38)"/></g><g stroke="#ff8fb6"><path id="rz" d="M38 27V18"/><use href="#rz" transform="rotate(45 38 38)"/><use href="#rz" transform="rotate(135 38 38)"/><use href="#rz" transform="rotate(225 38 38)"/><use href="#rz" transform="rotate(315 38 38)"/></g></g><circle cx="38" cy="38" r="4" fill="#fff"/></svg><div><h3>Beautiful beginnings</h3><p>New pages, new adventures, and the same two people choosing each other.</p></div></div>
+</section>
+
+<style>
+#songs{background:linear-gradient(#5b2560,#2a1440)}
+.tune{display:flex;align-items:center;gap:14px;width:100%;min-height:72px;padding:10px 14px;margin-bottom:10px;border:0;border-radius:20px;background:#ffffff1f;text-align:left}
+.tune[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+.tune i{flex:none;width:48px;height:48px;border-radius:50%;background:var(--hot);display:grid;place-items:center}
+.tune svg{width:20px;fill:#fff}
+.tune b,.song b{display:block;font-weight:600;line-height:1.3}
+.tune small,.song small{font-size:14px;opacity:.85}
+.eq{margin-left:auto;display:flex;gap:3px;align-items:end;height:24px;visibility:hidden}
+.eq u{width:4px;height:100%;background:var(--hot);border-radius:2px;transform-origin:bottom;animation:eq .7s ease-in-out infinite alternate}
+.eq u:nth-child(2){animation-delay:-.4s}.eq u:nth-child(3){animation-delay:-.2s}
+@keyframes eq{from{transform:scaleY(.25)}}
+[aria-pressed=true] .eq{visibility:visible}
+#songs h3{margin:30px 0 6px}
+.song{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:10px 0;color:#fff;text-decoration:none;border-bottom:1px solid #ffffff2b}
+.song span:last-child{flex:none;color:#ffc2d6;font-weight:600}
+</style>
+<section id="songs"><h2>Songs for you</h2><p>Soft tunes to play while you read, and love songs for us to listen to together.</p>
+ <div id="tunes"></div>
+ <h3>Our love playlist</h3><div id="list"></div>
+</section>
+
+<style>
+#promises{background:var(--cream);color:var(--ink)}
+#promises h2{color:#a82c5f}
+#promises h3{color:#a82c5f;margin:26px 0 6px}
+#promises li,#future li{list-style:none;position:relative;padding:11px 0 11px 34px}
+#promises ul,#future ul{padding:0}
+#promises li+li{border-top:1px solid #e9c3c4}
+#promises li:before,#future li:before{content:"♥\FE0E";position:absolute;left:4px;color:var(--hot)}
+</style>
+<section id="promises"><h2>My promises to you</h2>
+ <h3>What I promise…</h3><ul><li>To stand beside you in every phase, not only the easy ones.</li><li>To listen and understand before reacting.</li><li>To never let ego become bigger than our bond.</li><li>To celebrate your wins as happily as my own.</li></ul>
+ <h3>And I will keep trying…</h3><ul><li>To make time for us, even on busy days.</li><li>To turn disagreements into conversations, not distance.</li><li>To make you feel respected, valued, and loved.</li><li>To keep growing with you, one day at a time.</li></ul>
+</section>
+
+<style>
+#future{background:var(--plum)}
+#future .y{font:500 60px/1 var(--serif);color:var(--rose);margin:22px 0 6px}
+#future li:before{color:var(--rose)}
+</style>
+<section id="future"><h2>From 2025 to 2027, with you</h2><p>A little wish list for the chapters ahead.</p>
+ <div class="y">2025</div><ul><li>The year our story began.</li><li>Learning each other's little habits.</li><li>Our first memories, laughs, and apologies.</li><li>Finding our own way of saying “I love you”.</li></ul>
+ <div class="y">2027</div><ul><li>More travels and new experiences together.</li><li>Supporting each other's biggest dreams.</li><li>More laughter, patience, and understanding.</li><li>Making ordinary days feel extraordinary.</li><li>Growing closer while growing individually.</li></ul>
+</section>
+
+<style>
+#letter{background:#a03f78;padding-inline:14px}
+#letter h2{color:#ffe1ec;margin-bottom:24px}
+.paper{background:var(--cream);color:var(--ink);padding:0 22px 30px;border-radius:6px;box-shadow:0 18px 40px #3b0f3466;overflow:hidden}
+.flap{display:block;width:calc(100% + 44px);margin:0 -22px 14px}
+.paper h3{font:400 40px/1.2 var(--script);color:#a82c5f;margin-bottom:12px}
+.paper p{margin-bottom:16px;line-height:1.75}
+.sign{font:400 32px/1.2 var(--script);color:#a82c5f;text-align:right}
+</style>
+<section id="letter"><h2>A letter for you, Ashmita</h2>
+ <div class="paper"><svg class="flap" viewBox="0 0 400 96" aria-hidden="true"><path d="M0 0H400L200 74Z" fill="#f3b9c0"/><path d="M0 0 200 74 400 0" fill="none" stroke="#dd8fa0" stroke-width="2"/><circle cx="200" cy="66" r="26" fill="#c22c63"/><circle cx="200" cy="66" r="20" fill="#e23d78"/><use href="#h" transform="translate(200 57) scale(.8)" fill="#ffd3e0"/></svg>
+ <h3>Dear Ashmita,</h3>
+ <p>I don't know how to fit everything I feel into a few paragraphs, but I want to try. Since 27 September 2025, life has had a new kind of colour. You have become such a beautiful part of my everyday life — in my smiles, my thoughts, my silly stories, and even in the little moments when I miss you.</p>
+ <p>We both know that we are not perfect. Sometimes we fight, sometimes we misunderstand each other, and sometimes we take time to make things right. But what matters to me is that we keep learning, keep talking, and keep choosing love over ego.</p>
+ <p>For this New Year, I wish you endless happiness, good health, confidence, success, and every opportunity your heart is waiting for. I want to see you achieve your dreams, and I want to be the person cheering for you from the closest seat.</p>
+ <p>My wish is not for a perfect year. My wish is for a real one — with honest conversations, silly laughter, warm hugs, new places, unforgettable memories, and us becoming better together.</p>
+ <p>Thank you for being my Bbu, my Sona, and my Ashmita. You are loved more than this little website can ever explain.</p>
+ <div class="sign">Yours, with all my love ♡</div></div>
+</section>
+
+<style>
+#final{text-align:center;background:linear-gradient(#a03f78,#4b1f5c 45%,#1d0f33)}
+#final svg{width:92px;overflow:visible}
+#final h2{font-size:58px;color:#ffc2d6;margin:14px 0}
+#final p{color:#ffe9f2;margin-bottom:26px;max-width:none}
+footer{text-align:center;padding:0 20px 28px;font-size:14px;color:var(--soft)}
+nav{position:fixed;z-index:20;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;display:grid;grid-template-columns:repeat(6,1fr);background:#1d0f33;border-top:1px solid #ffffff2b;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{display:grid;justify-items:center;align-content:center;gap:3px;height:64px;color:#dcbdd0;text-decoration:none;font-size:13px;line-height:1}
+nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav a.on{color:var(--rose)}nav a.on svg{fill:#ff8fb64d}
+#mus{place-self:center;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:var(--hot);display:grid;place-items:center}
+nav #mus svg{width:20px;height:20px;fill:#fff;stroke:none}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden;max-width:430px;margin:auto}
+#petals i{position:absolute;top:-30px;width:12px;height:16px;border-radius:80% 0 80% 20%;background:#ff9dbd;opacity:.42;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(50px,110vh) rotate(420deg)}}
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:20px;background:#12091fcc;color:var(--ink)}
+dialog[open]{display:grid;place-items:center}
+dialog::backdrop{background:none}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.card{position:relative;background:var(--cream);width:100%;max-width:370px;max-height:calc(100dvh - 60px);overflow:auto;border-radius:26px;padding:34px 24px 24px;text-align:center;animation:pop .45s cubic-bezier(.2,1.5,.5,1)}
+@keyframes pop{from{transform:scale(.7)}}
+.card h2{color:#a82c5f;font-size:42px;margin-bottom:14px}
+.card p{color:var(--ink);margin:0 0 22px;max-width:none}
+</style>
+<section id="final"><svg viewBox="-22 -8 44 36" aria-hidden="true"><use class="beat" href="#h" fill="#ff8fb6"/></svg>
+ <h2>Happy New Year, Ashmita!</h2><p>More love. More growth. More us.<br>And a thousand little reasons to smile together.</p>
+ <button class="btn" id="open2">Open one last surprise ♡</button>
+</section>
+<footer style="background:#1d0f33">Made with love, only for Ashmita ♡<br>Our story began 27.09.2025</footer>
+
+<div id="petals" aria-hidden="true"></div>
+<nav aria-label="Sections">
+ <a href="#home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4Z"/></svg>Home</a>
+ <a href="#story"><svg viewBox="0 0 24 24"><path d="M12 20C5 15 3 11 4 8c2-4 6-3 8 0 2-3 6-4 8 0 1 3-1 7-8 12Z"/></svg>Story</a>
+ <a href="#songs"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.500" cy="16" r="2.500"/></svg>Songs</a>
+ <a href="#promises"><svg viewBox="0 0 24 24"><path d="m12 3 2.700 5.700 6.300.8-4.600 4.300 1.200 6.200L12 17l-5.600 3 1.200-6.200L3 9.500l6.300-.8Z"/></svg>Promises</a>
+ <a href="#letter"><svg viewBox="0 0 24 24"><path d="M3 6h18v13H3ZM3 7l9 7 9-7"/></svg>Letter</a>
+ <button id="mus" aria-label="Play music"></button>
 </nav>
-
-<!-- BURGERS -->
-<section class="section" id="burgers">
-<h2>🍔 Burgers</h2>
-<div class="menu-grid">
-<div class="card">
-<h3>Veg Burger</h3>
-<select id="vegBurger"><option value="30">Regular - ₹30</option></select>
-<button onclick="addToCart('Veg Burger','vegBurger')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Paneer Burger</h3>
-<select id="paneerBurger"><option value="35">Regular - ₹35</option></select>
-<button onclick="addToCart('Paneer Burger','paneerBurger')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Cheese Burger</h3>
-<select id="cheeseBurger"><option value="40">Regular - ₹40</option></select>
-<button onclick="addToCart('Cheese Burger','cheeseBurger')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Crunchy Burger</h3>
-<select id="crunchyBurger"><option value="60">Regular - ₹60</option></select>
-<button onclick="addToCart('Crunchy Burger','crunchyBurger')">Add to Cart</button>
-</div>
-</div>
-</section>
-
-<!-- MOMOS -->
-<section class="section" id="momos">
-<h2>🥟 Momos</h2>
-<div class="menu-grid">
-<div class="card">
-<h3>Steam Veg Momos</h3>
-<select id="steamVeg">
-<option value="30">Half - ₹30</option>
-<option value="50">Full - ₹50</option>
-</select>
-<button onclick="addToCart('Steam Veg Momos','steamVeg')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Steam Paneer Momos</h3>
-<select id="steamPaneer">
-<option value="40">Half - ₹40</option>
-<option value="60">Full - ₹60</option>
-</select>
-<button onclick="addToCart('Steam Paneer Momos','steamPaneer')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Kurkure Veg Momos</h3>
-<select id="kurkureVeg">
-<option value="50">Half - ₹50</option>
-<option value="90">Full - ₹90</option>
-</select>
-<button onclick="addToCart('Kurkure Veg Momos','kurkureVeg')">Add to Cart</button>
-</div>
-</div>
-</section>
-
-<!-- CHAAP -->
-<section class="section" id="chaap">
-<h2>🍢 Chaap & Fries</h2>
-<div class="menu-grid">
-<div class="card">
-<h3>Malai Chaap</h3>
-<select id="malaiChaap">
-<option value="40">Half - ₹40</option>
-<option value="60">Full - ₹60</option>
-</select>
-<button onclick="addToCart('Malai Chaap','malaiChaap')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>French Fries</h3>
-<select id="fries">
-<option value="30">Regular - ₹30</option>
-<option value="50">Large - ₹50</option>
-</select>
-<button onclick="addToCart('French Fries','fries')">Add to Cart</button>
-</div>
-</div>
-</section>
-
-<!-- CHINESE -->
-<section class="section" id="chinese">
-<h2>🍜 Chinese</h2>
-<div class="menu-grid">
-<div class="card">
-<h3>Veg Chowmin</h3>
-<select id="chowmin">
-<option value="40">Half - ₹40</option>
-<option value="70">Full - ₹70</option>
-</select>
-<button onclick="addToCart('Veg Chowmin','chowmin')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Fried Rice</h3>
-<select id="friedRice">
-<option value="40">Half - ₹40</option>
-<option value="70">Full - ₹70</option>
-</select>
-<button onclick="addToCart('Fried Rice','friedRice')">Add to Cart</button>
-</div>
-
-<div class="card">
-<h3>Chilli Potato</h3>
-<select id="chilliPotato">
-<option value="50">Half - ₹50</option>
-<option value="80">Full - ₹80</option>
-</select>
-<button onclick="addToCart('Chilli Potato','chilliPotato')">Add to Cart</button>
-</div>
-</div>
-</section>
-
-<!-- COMBO -->
-<section class="section" id="combo">
-<h2>🎉 Special Combo</h2>
-<div class="card">
-<h3>₹149 Special Combo</h3>
-<select id="combo149">
-<option value="149">Full Combo - ₹149</option>
-</select>
-<button onclick="addToCart('Special Combo','combo149')">Add to Cart</button>
-</div>
-</section>
-
-<!-- CART -->
-<div class="cart-box">
-<h3>🛒 Cart</h3>
-<div id="cartItems"></div>
-<hr>
-<p>Total: ₹<span id="total">0</span></p>
-<br>
-<button onclick="checkout()">Checkout WhatsApp</button>
-</div>
-
-<footer>
-© 2026 Shree Shyam Fast Food Corner
-</footer>
-
-<a href="https://wa.me/918448746463" class="whatsapp-float" target="_blank">
-<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
-</a>
+<dialog id="dlg" aria-labelledby="dt"><canvas id="sky"></canvas><div class="card"><h2 id="dt"></h2><p id="dp"></p><button class="btn" id="hug">A hug for you ♡</button></div></dialog>
 
 <script>
-let cart=[];
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const PLAY='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2 18 10 5 18Z"/></svg>',PAUSE='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h4v16H4ZM12 2h4v16h-4Z"/></svg>';
 
-function addToCart(item,selectId){
-let select=document.getElementById(selectId);
-let price=parseInt(select.value);
-let plate=select.options[select.selectedIndex].text;
-cart.push({item,plate,price});
-updateCart();
+// Stars and petals
+$('stars').innerHTML=Array.from({length:46},(_,i)=>`<circle class="star" cx="${(Math.abs(Math.sin(i*12.99)*43758)%430).toFixed(1)}" cy="${(Math.abs(Math.sin(i*78.23+1)*24634)%240).toFixed(1)}" r="${i%5?1.1:2}" fill="#fff" style="animation-delay:-${i%7*.7}s"/>`).join('');
+$('petals').innerHTML=Array.from({length:9},(_,i)=>`<i style="left:${(i*41)%100}%;animation-duration:${13+i*7%11}s;animation-delay:-${i*3.1}s"></i>`).join('');
+
+// Days together, and countdown to 2027 in the viewer's own time
+const start=new Date(2025,8,27),ny=new Date(2027,0,1);
+function tick(){
+ const n=new Date();
+ $('days').textContent=Math.max(0,Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-start)/864e5));
+ const s=Math.ceil((ny-n)/1000);
+ if(s<=0){if(!$('count').hidden){$('count').hidden=true;$('count').style.display='none';$('cap').textContent='2027 is here, and so are we ♡';$('cap').style.font='500 26px/1.3 var(--serif)';$('cap').style.setProperty('margin-bottom','22px','important')}return}
+ $('cd').textContent=Math.floor(s/86400);$('ch').textContent=Math.floor(s/3600)%24;$('cm').textContent=Math.floor(s/60)%60;$('cs').textContent=s%60;
 }
+tick();setInterval(tick,1000);
 
-function updateCart(){
-let html="";
-let total=0;
-cart.forEach(p=>{
-total+=p.price;
-html+=`<p>${p.item} (${p.plate}) - ₹${p.price}</p>`;
-});
-document.getElementById("cartItems").innerHTML=html;
-document.getElementById("total").innerText=total;
+// Playlist: change, add or remove songs here
+const songs=[
+ ['Raataan Lambiyan','Jubin Nautiyal, Asees Kaur'],
+ ['Kesariya','Arijit Singh'],
+ ['Tum Se Hi','Mohit Chauhan'],
+ ['Tera Ban Jaunga','Akhil Sachdeva, Tulsi Kumar'],
+ ['Pehla Nasha','Udit Narayan, Sadhana Sargam'],
+ ['Perfect','Ed Sheeran']];
+$('list').innerHTML=songs.map(([t,a])=>`<a class="song" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(t+' '+a)}"><span><b>${t}</b><small>${a}</small></span><span>YouTube</span></a>`).join('');
+
+// Original tunes, played by the browser. mel = [note, length in half-beats]; 0 is a rest.
+const tunes=[
+ {t:'Chaandni Raat',d:'Slow music box',bpm:76,n:8,ch:[[48,55,64],[43,50,59],[45,52,60],[41,48,57],[48,55,64],[43,50,59],[41,48,57],[48,55,64]],
+  mel:[[76,2],[79,2],[77,1],[76,1],[74,2],[74,3],[71,1],[74,4],[72,2],[76,2],[74,1],[72,1],[71,2],[69,6],[0,2],[67,2],[72,2],[74,1],[76,1],[79,2],[77,2],[74,2],[71,2],[74,2],[69,2],[72,2],[77,2],[74,2],[72,6],[0,2]]},
+ {t:'Tere Saath',d:'Warm and gentle waltz',bpm:104,n:6,ch:[[50,57,66],[47,54,62],[43,50,59],[45,52,61],[50,57,66],[47,54,62],[43,50,59],[50,57,66]],
+  mel:[[78,2],[81,2],[78,2],[74,4],[76,2],[78,2],[76,2],[74,2],[73,4],[69,2],[74,2],[78,2],[81,2],[83,4],[81,2],[79,2],[78,2],[76,2],[74,6]]},
+ {t:'Nayi Subah',d:'Bright and hopeful',bpm:92,n:8,ch:[[45,52,61],[42,49,57],[38,45,54],[40,47,56],[45,52,61],[42,49,57],[38,45,54],[45,52,61]],
+  mel:[[69,1],[71,1],[73,2],[76,4],[78,2],[76,2],[73,2],[69,2],[74,2],[73,1],[71,1],[69,4],[71,6],[0,2],[73,1],[74,1],[76,2],[81,4],[80,2],[78,2],[76,2],[73,2],[74,2],[78,2],[76,1],[74,1],[71,2],[69,6],[0,2]]}];
+$('tunes').innerHTML=tunes.map((s,i)=>`<button class="tune" id="tune${i}" aria-pressed="false"><i></i><span><b>${s.t}</b><small>${s.d}</small></span><span class="eq" aria-hidden="true"><u></u><u></u><u></u></span></button>`).join('');
+let ctx,out,timer,cur=-1,last=0;
+function note(m,at,len,vol){
+ const g=ctx.createGain();g.gain.setValueAtTime(.0001,at);g.gain.linearRampToValueAtTime(vol,at+.012);g.gain.exponentialRampToValueAtTime(.0001,at+len);g.connect(out);
+ [[1,1,'triangle'],[2,.22,'sine'],[4,.06,'sine']].forEach(([k,v,w])=>{const o=ctx.createOscillator(),q=ctx.createGain();o.type=w;o.frequency.value=440*2**((m-69)/12)*k;q.gain.value=v;o.connect(q).connect(g);o.start(at);o.stop(at+len+.05)});
 }
-
-function checkout(){
-if(cart.length===0){
-alert("Cart is empty");
-return;
+function paint(){
+ tunes.forEach((s,i)=>{const b=$('tune'+i),p=i===cur;b.setAttribute('aria-pressed',p);b.querySelector('i').innerHTML=p?PAUSE:PLAY});
+ $('mus').innerHTML=cur<0?PLAY:PAUSE;$('mus').setAttribute('aria-label',cur<0?'Play music':'Pause music');
 }
+function stop(){clearInterval(timer);if(out){const o=out;o.gain.setTargetAtTime(0,ctx.currentTime,.08);setTimeout(()=>o.disconnect(),900);out=null}cur=-1;paint()}
+function play(i){
+ stop();
+ try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume()}catch(e){return}
+ cur=last=i;paint();
+ out=ctx.createGain();out.gain.value=.5;out.connect(ctx.destination);
+ const dl=ctx.createDelay(1),fb=ctx.createGain();dl.delayTime.value=.33;fb.gain.value=.3;out.connect(dl);dl.connect(fb);fb.connect(dl);fb.connect(ctx.destination);
+ const s=tunes[i],e=30/s.bpm,ev=[];let p=0;
+ for(const[m,l]of s.mel){if(m)ev.push([p,m,l*e+1,.3]);p+=l}
+ const tot=s.ch.length*s.n;
+ s.ch.forEach((c,b)=>{const a=s.n===6?[0,1,2,1,2,1]:[0,1,2,1,2,1,2,1];a.forEach((k,j)=>ev.push([b*s.n+j,c[k],j?1.2:2.4,j?.1:.17]))});
+ ev.sort((a,b)=>a[0]-b[0]);
+ let k=0,lap=0,t0=ctx.currentTime+.15;
+ const run=()=>{
+  while(cur===i){
+   if(k===ev.length){k=0;t0+=tot*e;if(++lap===3){const w=t0-ctx.currentTime;clearInterval(timer);timer=setTimeout(()=>play((i+1)%tunes.length),w*1000+600);return}}
+   const v=ev[k],at=t0+v[0]*e;if(at>ctx.currentTime+1.6)return;
+   if(at>=ctx.currentTime)note(v[1],at,v[2],v[3]);k++;
+  }};
+ timer=setInterval(run,250);run();
+}
+tunes.forEach((s,i)=>$('tune'+i).onclick=()=>cur===i?stop():play(i));
+$('mus').onclick=()=>cur<0?play(last):stop();
+paint();
 
-let total=0;
-let invoice="🧾 *Shree Shyam Fast Food Corner Invoice*\n";
-invoice+="-----------------------------------\n";
+// Surprise cards with fireworks
+const cards=[['My first wish of the New Year is you ♡','Happy New Year, my Ashmita! I hope this year brings you peace in your heart, confidence in your steps, success in everything you work for, and happiness in the smallest moments. May we collect beautiful memories, understand each other a little better, and keep making each other smile. I love you, Bbu. ♡'],
+['You + Me + many more chapters ♡','Whatever the next year brings, I hope we meet it with kindness, patience, laughter, and love. I cannot promise every day will be easy, but I can promise to keep showing up and trying. Here is to our story, Ashmita. ♡']];
+const dlg=$('dlg');let raf;
+function fire(){
+ if(calm)return;
+ const c=$('sky'),g=c.getContext('2d'),r=Math.min(devicePixelRatio||1,2),W=innerWidth,H=innerHeight,cols=['#ff8fb6','#ffd98e','#fff','#ff5c93','#ffb08a'];
+ c.width=W*r;c.height=H*r;g.scale(r,r);let ps=[],f=0;
+ const step=()=>{
+  if(!dlg.open)return;
+  if(f++%38===0&&f<700){const x=W*(.12+Math.random()*.76),y=H*(Math.random()<.6?.06+Math.random()*.16:.8+Math.random()*.12),col=cols[f%5],heart=f%3===0;
+   for(let i=0;i<44;i++){const a=i/44*Math.PI*2;let vx=Math.cos(a)*2.6,vy=Math.sin(a)*2.6;
+    if(heart){vx=Math.sin(a)**3*3;vy=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/16*3}
+    ps.push({x,y,vx,vy,l:1,col})}}
+  g.clearRect(0,0,W,H);
+  ps=ps.filter(p=>(p.l-=.014)>0);
+  for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy=p.vy*.97+.02;g.globalAlpha=p.l;g.fillStyle=p.col;g.beginPath();g.arc(p.x,p.y,2.2,0,7);g.fill()}
+  raf=requestAnimationFrame(step)};
+ cancelAnimationFrame(raf);step();
+}
+function show(i){$('dt').textContent=cards[i][0];$('dp').textContent=cards[i][1];dlg.showModal();if(cur<0)play(last);fire()}
+$('open1').onclick=()=>show(0);$('open2').onclick=()=>show(1);$('hug').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 
-cart.forEach((p,i)=>{
-total+=p.price;
-invoice+=`${i+1}. ${p.item}\n   ${p.plate}\n   ₹${p.price}\n\n`;
-});
-
-invoice+="-----------------------------------\n";
-invoice+=`💰 *Total Amount: ₹${total}*\n`;
-invoice+="Thank you 🙏";
-
-let phone="918448746463";
-let url=`https://wa.me/${phone}?text=${encodeURIComponent(invoice)}`;
-window.open(url,"_blank");
+// Highlight the current tab
+const tabs=[...document.querySelectorAll('nav a')];
+function mark(){let on=tabs[0];for(const a of tabs)if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.4)on=a;tabs.forEach(a=>a.classList.toggle('on',a===on))}
+addEventListener('scroll',mark,{passive:true});mark();
 }
 </script>
-
 </body>
 </html>
